@@ -1,3 +1,4 @@
 .quarto/
 *.typ
 *.html
+*_files/
