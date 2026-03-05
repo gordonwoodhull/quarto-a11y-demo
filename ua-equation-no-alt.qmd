@@ -1,0 +1,17 @@
+---
+title: "Equation without alt text"
+lang: en
+format:
+  pdf:
+    pdf-standard: ua-2
+  typst:
+    pdf-standard: ua-1
+---
+
+# Math content
+
+Here is an equation:
+
+$$
+E = mc^2
+$$

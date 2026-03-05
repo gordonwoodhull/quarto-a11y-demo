@@ -1,0 +1,16 @@
+---
+title: "Caption without fig-alt"
+lang: en
+format:
+  pdf:
+    pdf-standard: ua-2
+  typst:
+    pdf-standard: ua-1
+---
+
+# Image with caption only
+
+This image has a caption (in square brackets) but no `fig-alt` attribute,
+so it lacks actual alt text for screen readers.
+
+![Penrose tiling](penrose.svg)

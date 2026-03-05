@@ -1,0 +1,17 @@
+---
+title: "Skipped heading level"
+lang: en
+format:
+  pdf:
+    pdf-standard: ua-2
+  typst:
+    pdf-standard: ua-1
+---
+
+# Heading level 1
+
+Some content.
+
+### Heading level 3
+
+This skips level 2, which violates document structure accessibility rules.

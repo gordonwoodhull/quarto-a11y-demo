@@ -1,0 +1,14 @@
+---
+title: "Inline math without alt text"
+lang: en
+format:
+  pdf:
+    pdf-standard: ua-2
+  typst:
+    pdf-standard: ua-1
+---
+
+# Inline math
+
+The famous equation $E = mc^2$ appears inline in this paragraph,
+along with $\sum_{i=1}^{n} x_i$ and $\int_0^\infty e^{-x} dx$.
