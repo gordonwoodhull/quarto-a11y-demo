@@ -1,0 +1,13 @@
+---
+title: "Alt text test"
+keep-tex: true
+format:
+  html:
+    axe: { output: "document" }
+  typst:
+    pdf-standard: ua-1
+  pdf:
+    pdf-standard: ua-2
+---
+
+![This is the alt text](penrose.svg)
