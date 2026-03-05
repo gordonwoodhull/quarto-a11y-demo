@@ -1,5 +1,5 @@
 ---
-title: "Caption without fig-alt"
+title: "Plot caption without fig-alt"
 lang: en
 format:
   pdf:
@@ -8,9 +8,16 @@ format:
     pdf-standard: ua-1
 ---
 
-# Image with caption only
+# Plot without alt text
 
-This image has a caption (in square brackets) but no `fig-alt` attribute,
-so it lacks actual alt text for screen readers.
+This code chunk produces a figure with a caption but no `fig-alt`,
+so the generated plot image has no alt text for screen readers.
 
-![Penrose tiling](penrose.svg)
+```{r}
+#| label: fig-mpg-by-weight
+#| fig-cap: "MPG vs weight by cylinder count"
+library(ggplot2)
+ggplot(mtcars, aes(wt, mpg, color = factor(cyl))) +
+  geom_point() +
+  geom_smooth(method = "lm")
+```
