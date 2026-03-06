@@ -2,14 +2,14 @@
 title: "Skipped heading level"
 lang: en
 format:
-  html:
-    axe: { output: "document" }
-  revealjs:
-    axe: { output: "document" }
   pdf:
     pdf-standard: ua-2
   typst:
     pdf-standard: ua-1
+  html:
+    axe: { output: "document" }
+  revealjs:
+    axe: { output: "document" }
 ---
 
 # Heading level 1

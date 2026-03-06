@@ -2,14 +2,14 @@
 title: "Alt text test"
 keep-tex: true
 format:
+  pdf:
+    pdf-standard: ua-2
+  typst:
+    pdf-standard: ua-1
   html:
     axe: { output: "document" }
   revealjs:
     axe: { output: "document" }
-  typst:
-    pdf-standard: ua-1
-  pdf:
-    pdf-standard: ua-2
 ---
 
 ![This is a caption, not alt text](penrose.svg){#fig-penrose}
