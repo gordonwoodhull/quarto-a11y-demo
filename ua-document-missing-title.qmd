@@ -3,6 +3,8 @@ lang: en
 format:
   html:
     axe: { output: "document" }
+  revealjs:
+    axe: { output: "document" }
   pdf:
     pdf-standard: ua-2
     keep-tex: true

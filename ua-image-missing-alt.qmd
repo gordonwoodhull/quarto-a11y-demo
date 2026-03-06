@@ -4,10 +4,14 @@ keep-tex: true
 format:
   html:
     axe: { output: "document" }
+  revealjs:
+    axe: { output: "document" }
   typst:
     pdf-standard: ua-1
   pdf:
     pdf-standard: ua-2
 ---
 
-![This is the alt text](penrose.svg)
+![This is a caption, not alt text](penrose.svg){#fig-penrose}
+
+See @fig-penrose.
